@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="Img Ordner/Website Icon Ordner/Logo Overlay 1.1.png"
+    />
+    <title>[ Twitch ] SDG47 - Spotify &amp; YT Musik - Style 1</title>
+    <link rel="stylesheet" href="sdg47-spotify-&-youtube-widget-style-1.css" />
+    <style></style>
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script defer src="sdg47-spotify-&-youtube-widget-style-1.js"></script>
+  </head>
+  <body>
+    <div id="mainContainerId" class="main-container">
+      <div id="subContainerId" class="sub-container">
+        <!-- Layer 1: Gradient background -->
+        <div id="mainBackgroundContainerId" class="main-background-container">
+          <div
+            id="subBackgroundContainerId"
+            class="sub-background-container"
+          ></div>
+        </div>
+
+        <!-- Layer 2: Blur overlay -->
+        <div id="mainBlurContainerId" class="main-blur-container">
+          <div id="subBlurContainerId" class="sub-blur-container"></div>
+        </div>
+
+        <!-- Layer 3: Album art backdrop (filled by JS) -->
+        <div
+          id="mainBackgroundCoverContainerId"
+          class="main-background-cover-container"
+        >
+          <div
+            id="subBackgroundCoverContainerId"
+            class="sub-background-cover-container"
+          ></div>
+        </div>
+
+        <!-- Layer 4: Neon border glow ring -->
+        <div id="mainBorderContainerId" class="main-border-container">
+          <div id="subBorderContainerId" class="sub-border-container"></div>
+        </div>
+
+        <!-- Layer 5: All controls -->
+        <div id="mainControlContainerId" class="main-control-container">
+          <!-- Song title -->
+          <div id="mainSongNameContainerId" class="main-song-name-container">
+            <h1 id="subSongNameHOneId" class="sub-song-name-h-one"></h1>
+          </div>
+
+          <!-- Artist name -->
+          <div
+            id="mainArtistNameContainerId"
+            class="main-artist-name-container"
+          >
+            <h2 id="subArtistNameHTwoId" class="sub-artist-name-h-two"></h2>
+          </div>
+
+          <!-- Time + Progress bar -->
+          <div
+            id="mainTimeControlContainerId"
+            class="main-time-control-container"
+          >
+            <div id="songTimeTxtContainerId" class="song-time-txt-container">
+              <span id="songTimeTxtId" class="song-time-txt">0:00</span>
+            </div>
+            <div
+              id="mainProgressBarContainerId"
+              class="main-progress-bar-container"
+            >
+              <div
+                id="subProgressBarContainerId"
+                class="sub-progress-bar-container"
+              >
+                <div
+                  id="trackLineContainerId"
+                  class="track-line-container"
+                ></div>
+                <div
+                  id="visualizerContainerId"
+                  class="visualizer-container"
+                ></div>
+                <div
+                  id="trackFillContainerId"
+                  class="track-fill-container"
+                ></div>
+                <div id="knobContainerId" class="knob-coontainer"></div>
+              </div>
+            </div>
+            <div
+              id="songTimeLengthTxtContainerId"
+              class="song-time-length-txt-container"
+            >
+              <span id="songTimeLengthTxtId" class="song-time-length-txt"
+                >0:00</span
+              >
+            </div>
+          </div>
+
+          <!-- Playback controls -->
+          <div
+            id="mainMusicControlContainerId"
+            class="main-music-control-container"
+          >
+            <div id="shuffleIconContaierId" class="shuffle-icon-container">
+              <span id="shuffleIconId" class="shuffle-icon">shuffle</span>
+            </div>
+            <div
+              id="skipPreviousIconContainerId"
+              class="skip-previous-icon-container"
+            >
+              <span id="skipPreviousIconId" class="skip-previous-icon"
+                >skip_previous</span
+              >
+            </div>
+            <div
+              id="playArrowIconContainerId"
+              class="play-arrow-icon-container"
+            >
+              <span id="playArrowIconId" class="play-arrow-icon"
+                >play_arrow</span
+              >
+            </div>
+            <div id="skipNextIconContainerId" class="skip-next-icon-container">
+              <span id="skipNextIconId" class="skip-next-icon">skip_next</span>
+            </div>
+            <div id="repeatIconContainerId" class="repeat-icon-container">
+              <span id="repeatIconId" class="repeat-icon">repeat</span>
+            </div>
+          </div>
+
+          <!-- Footer: requester + volume -->
+          <div id="footerContainerId" class="footer-container">
+            <div id="requestMainContainerId" class="request-main-container">
+              <div id="requestImgContainerId" class="request-img-container">
+                <img
+                  width="300"
+                  height="300"
+                  id="requestImgId"
+                  src=""
+                  alt=""
+                  class="request-img"
+                  loading="eager"
+                />
+              </div>
+              <div id="requestNameContainerId" class="request-name-container">
+                <h3 id="requestNameHThreeId" class="request-name-h-three"></h3>
+              </div>
+            </div>
+            <div id="mainVolumeContainerId" class="main-volume-container">
+              <div
+                id="subVolumeIconContainerId"
+                class="sub-volume-icon-container"
+              >
+                <span id="volumeIconId" class="volume-icon">volume_up</span>
+              </div>
+              <div
+                id="mainVolumeBarContainerId"
+                class="main-volume-bar-container"
+              >
+                <div
+                  id="subVolumeBarContainerId"
+                  class="sub-volume-bar-container"
+                >
+                  <div
+                    id="volumeFillContainerId"
+                    class="volume-fill-container"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
